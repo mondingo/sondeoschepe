@@ -1,0 +1,8 @@
+
+{
+  "name": "Sondeos Chepe - Perforaciones y Pozos",
+  "description": "Sitio web profesional para Sondeos Chepe, expertos en perforación de pozos, sondeos y gestión integral de aguas en toda España.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
